@@ -1,0 +1,5 @@
+booking_id,customer,phone,email,dog,service,start
+B-1001,Maya Ortiz,+1 555 0101,maya@example.com,Biscuit,Evaluation,2026-12-02 09:30
+B-1002,Dev Patel,+1 555 0102,dev@example.com,Rocket,Evaluation,2026-12-02 11:00
+B-1001,Maya Ortiz,+1 555 0101,maya@example.com,Biscuit,Evaluation,2026-12-02 09:30
+B-1003,Lena Brooks,+1 555 0103,lena@example.com,Mochi,Evaluation,2026-12-03 14:15
