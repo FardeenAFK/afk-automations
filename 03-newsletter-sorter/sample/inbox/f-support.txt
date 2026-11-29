@@ -1,4 +1,0 @@
-Date: 2026-11-25
-Subject: Cutting support replies from a day to an hour
-
-How a small software company answers customer email faster using saved replies and a triage rota. Includes numbers before and after.
